@@ -39,7 +39,11 @@ The Alpha brings market discovery, charts, order entry, and positions into one i
 
 ## Roadmap
 
-- Validate a crypto-funded spot flow from wallet connection and funding through quote, purchase, sale, and withdrawal. This involves developing and deploying an onchain cash management system to combine multiple user wallets into a seamless experience.
+- Perps testnet experience already validated on testnet, ready to integrate with other onchain flows.
+- Validate a crypto-funded spot flow from wallet connection and funding through quote, purchase, sale, and withdrawal. This involves developing and deploying an onchain cash management system to combine multiple user wallets into a seamless experience. This solution will integrate a separate Perps approved balance that can only be accessed in certain jurisdictions. Testnet success will be achieved before a mainnet release.
+- Onboard with service providers to add permanent wallet and fiat onramp infrastructure.
+- Curate token selection algorithm 
+- UI overhaul to fix visual issues, TradingView integration, etc.
 - Exercise network-specific wallet and execution flows on supported test networks, including work toward Arbitrum and Robinhood Chain integrations.
 - Improve transaction status, error recovery, and network clarity ahead of a broader release.
 
